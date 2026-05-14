@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Ashiyana 👋
 
-<!--
-**AshiyanaAnwar/AshiyanaAnwar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BSc Computer Science Student  
+💻 Aspiring Full Stack Developer  
+⚛️ Learning React, JavaScript, Python & Django  
+🚀 Building projects and improving daily  
 
-Here are some ideas to get you started:
+## Tech Stack
+- HTML
+- CSS
+- JavaScript
+- React
+- Python
+- Django
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Working On
+- Full Stack Projects
+- React UI Development
+- Backend Development with Django
